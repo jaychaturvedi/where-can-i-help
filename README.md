@@ -92,7 +92,7 @@ A missing optional tool only switches off its own step.
 ## Install
 
 ```
-/plugin marketplace add OWNER/ownership-sweep
+/plugin marketplace add jaychaturvedi/where-can-i-help
 /plugin install ownership-sweep@ownership-sweep
 ```
 

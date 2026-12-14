@@ -1,0 +1,14 @@
+{
+  "name": "ownership-sweep",
+  "owner": {
+    "name": "Jay Chaturvedi"
+  },
+  "plugins": [
+    {
+      "name": "ownership-sweep",
+      "source": "./",
+      "description": "A recurring 'where can I help?' sweep: finds Slack threads, tickets and health problems that need you, drafts replies (never sends them) and DMs you a digest.",
+      "category": "productivity"
+    }
+  ]
+}

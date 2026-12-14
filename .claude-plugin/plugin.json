@@ -1,0 +1,11 @@
+{
+  "name": "ownership-sweep",
+  "version": "1.0.0",
+  "description": "A recurring 'where can I help?' sweep for Claude Code: finds Slack threads, tickets and health problems that need you, researches them, drafts replies (never sends them) and DMs you a digest.",
+  "author": {
+    "name": "Jay Chaturvedi"
+  },
+  "repository": "https://github.com/jaychaturvedi/where-can-i-help",
+  "license": "MIT",
+  "keywords": ["slack", "jira", "triage", "on-call", "productivity"]
+}
